@@ -39,6 +39,7 @@
         <tr><td>SR</td><td>8.0%</td></tr>
         <tr><td>R</td><td>90.0%</td></tr>
     </table>
+    <p class="muted">제자 풀에는 N·UR 등급이 존재하지 않아 해당 등급의 확률은 0%입니다.</p>
 
     <h3>2. 비급 복원 (비급 가챠)</h3>
     <p>비용: 단발 기 200 · 10연 기 1,800</p>
@@ -52,7 +53,7 @@
     </table>
 
     <h3>3. 영물 소환 (영물 가챠)</h3>
-    <p>비용: 단발 기 500 (10연 미지원)</p>
+    <p>비용: 단발 기 500 · 10연 기 4,500</p>
     <table>
         <tr><th>등급</th><th>확률</th></tr>
         <tr><td>UR</td><td>0.3%</td></tr>
@@ -62,20 +63,61 @@
         <tr><td>N</td><td>64.7%</td></tr>
     </table>
 
-    <h3>4. 천장(보장) 제도</h3>
+    <h3>4. 장비 가챠</h3>
+    <p>비용: 단발 기 200 · 10연 기 1,800</p>
+    <table>
+        <tr><th>등급</th><th>확률</th></tr>
+        <tr><td>SSR</td><td>1.0%</td></tr>
+        <tr><td>SR</td><td>9.0%</td></tr>
+        <tr><td>R</td><td>90.0%</td></tr>
+    </table>
+    <p class="muted">시즌 픽업 기간 중 SSR 당첨 시 0.5% 확률로 해당 시즌 SSR 풀에서 지급됩니다.</p>
+
+    <h3>5. 장비 강화 성공 확률</h3>
+    <p>강화석을 소비해 장비를 +1~+15까지 강화합니다. 강화석 비용 = 목표 단계 수치입니다.</p>
+    <table>
+        <tr><th>목표 단계</th><th>성공 확률</th><th>실패 시</th></tr>
+        <tr><td>+1 ~ +5</td><td>100%</td><td>-</td></tr>
+        <tr><td>+6</td><td>95%</td><td>단계 유지</td></tr>
+        <tr><td>+7</td><td>90%</td><td>단계 유지</td></tr>
+        <tr><td>+8</td><td>85%</td><td>단계 유지</td></tr>
+        <tr><td>+9</td><td>80%</td><td>단계 유지</td></tr>
+        <tr><td>+10</td><td>70%</td><td>단계 유지</td></tr>
+        <tr><td>+11</td><td>65%</td><td>단계 -1</td></tr>
+        <tr><td>+12</td><td>60%</td><td>단계 -1</td></tr>
+        <tr><td>+13</td><td>55%</td><td>단계 -1</td></tr>
+        <tr><td>+14</td><td>50%</td><td>단계 -1</td></tr>
+        <tr><td>+15</td><td>40%</td><td>단계 -1</td></tr>
+    </table>
+    <p class="muted">+11 이상에서는 활력단(중) 1개를 추가 소비하는 <strong>안전 강화</strong>를 선택할 수 있으며,
+    이 경우 실패해도 단계가 내려가지 않습니다(성공 확률은 동일).</p>
+
+    <h3>6. 천장(보장) 제도</h3>
     <ul>
-        <li><strong>소프트 천장</strong> — 60연속 최고 등급 미획득 시 61회차부터 최고 등급 확률이 회당 +5%p 씩 증가 (최대 95%)</li>
-        <li><strong>하드 천장</strong> — 80회차에는 최고 등급 획득이 100% 확정</li>
-        <li>천장 카운터는 최고 등급 획득 시 초기화되며, 가챠 시스템(제자·비급·영물)별로 별도 집계됩니다</li>
-        <li><strong>VIP 7 이상 혜택</strong> — 소프트 천장 60→48회차, 하드 천장 80→64회차로 단축됩니다 (기본 등급 확률은 변동 없음)</li>
+        <li><strong>제자 가챠</strong> — 45연속 SSR 미획득 시 46회차부터 SSR 확률이 회당 +7%p 씩 증가하며,
+            <strong>60회차에 SSR 획득이 100% 확정</strong>됩니다.</li>
+        <li><strong>비급·영물 가챠</strong> — 60연속 최고 등급 미획득 시 61회차부터 회당 +5%p 씩 증가(최대 95%),
+            <strong>80회차에 100% 확정</strong>됩니다.</li>
+        <li><strong>장비 가챠</strong> — 60연속 SSR 미획득 시 61회차부터 회당 +2%p 씩 증가(최대 95%),
+            <strong>90회차에 100% 확정</strong>됩니다.</li>
+        <li>천장 카운터는 최고 등급 획득 시 초기화되며, 가챠 시스템별로 별도 집계됩니다.</li>
+        <li><strong>10연 보장</strong> — 모든 10연 뽑기는 SR 이상 최소 1개가 보장됩니다.</li>
+        <li><strong>신규 이용자 혜택</strong> — 누적 10회 뽑기 이전에 진행한 제자 10연 뽑기는 SSR 1개가 확정 지급됩니다.</li>
+        <li><strong>VIP 천장 단축</strong> — VIP 등급에 따라 천장 회차가 아래 배율로 단축됩니다.
+            기본 등급 확률은 변동하지 않습니다.
+            <br>VIP 3 ×0.95 · VIP 5 ×0.90 · VIP 7 ×0.80 · VIP 9 ×0.70 · VIP 10 ×0.65
+            <br>(예: 제자 가챠 60회차 천장 → VIP 7 은 48회차, VIP 10 은 39회차)</li>
     </ul>
 
-    <h3>5. 시즌 픽업</h3>
+    <h3>7. 시즌 픽업 및 세력 보너스</h3>
     <p>시즌 픽업 기간 중 픽업 대상의 등급 내 가중치가 상향될 수 있으며,
     해당 기간의 정확한 가중치는 게임 내 가챠 화면의 "확률 보기"에서 실시간으로 확인할 수 있습니다.
     등급별 확률(위 표)은 픽업과 무관하게 유지됩니다.</p>
+    <p>주간 세력 순위 1위 세력 소속 이용자에게는 7일간 제자 가챠 SSR 확률이
+    <strong>+1%p</strong> 적용됩니다(2.0% → 3.0%, 증가분은 R 등급에서 차감되어 합계 100%는 유지).
+    적용 중인 실제 확률은 게임 내 "확률 보기"에 반영되어 표시됩니다.</p>
 
-    <p class="muted">최종 갱신: 2026-06-11 · 확률 변경 시 본 페이지·게임 내 표시·스토어 설명을 동시 갱신합니다.</p>
+    <p class="muted">최종 갱신: 2026-08-06 · 확률 변경 시 본 페이지·게임 내 표시·스토어 설명을 동시 갱신합니다.</p>
 </section>
 
 <section class="lang-section">
@@ -83,11 +125,24 @@
     <p>Disclosed in accordance with the Korean Game Industry Act (probability disclosure mandate, effective 2024-03).
     The same rates are shown in-game and in store listings. All rolls are computed server-side.</p>
     <ul>
-        <li><strong>Disciple</strong> (150 Qi / 1,350 Qi ×10): SSR 2.0% · SR 8.0% · R 90.0%</li>
+        <li><strong>Disciple</strong> (150 Qi / 1,350 Qi ×10): SSR 2.0% · SR 8.0% · R 90.0%
+            (no N/UR entries exist in the disciple pool)</li>
         <li><strong>Martial Manual</strong> (200 Qi / 1,800 Qi ×10): UR 0.3% · SSR 2.0% · SR 8.0% · R 25.0% · N 64.7%</li>
-        <li><strong>Spirit Beast</strong> (500 Qi, single only): UR 0.3% · SSR 2.0% · SR 8.0% · R 25.0% · N 64.7%</li>
-        <li><strong>Pity</strong>: soft pity from pull 61 (+5%p per pull, cap 95%), guaranteed at pull 80.
-            VIP 7+: soft/hard pity shortened to 48/64.</li>
+        <li><strong>Spirit Beast</strong> (500 Qi / 4,500 Qi ×10): UR 0.3% · SSR 2.0% · SR 8.0% · R 25.0% · N 64.7%</li>
+        <li><strong>Equipment</strong> (200 Qi / 1,800 Qi ×10): SSR 1.0% · SR 9.0% · R 90.0%
+            (0.5% season-pickup shift on an SSR hit)</li>
+        <li><strong>Equipment enhancement</strong>: +1–5 100%; +6–10 95/90/85/80/70%;
+            +11–15 65/60/55/50/40% (failure drops one level; optional safe enhancement
+            costs 1 medium elixir and prevents the drop)</li>
+        <li><strong>Pity</strong> — Disciple: +7%p per pull from pull 46, guaranteed at pull 60.
+            Martial Manual / Spirit Beast: +5%p from pull 61 (cap 95%), guaranteed at pull 80.
+            Equipment: +2%p from pull 61 (cap 95%), guaranteed at pull 90.</li>
+        <li><strong>Ten-pull guarantee</strong>: every ten-pull yields at least one SR or above.
+            A player's first disciple ten-pull (before 10 cumulative pulls) yields a guaranteed SSR.</li>
+        <li><strong>VIP pity reduction</strong>: VIP 3 ×0.95 · VIP 5 ×0.90 · VIP 7 ×0.80 ·
+            VIP 9 ×0.70 · VIP 10 ×0.65 (base grade rates unchanged).</li>
+        <li><strong>Weekly top faction</strong>: members receive +1%p disciple SSR rate for 7 days
+            (2.0% → 3.0%, deducted from R so the total remains 100%).</li>
     </ul>
 </section>
 
