@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MileTally: mileage log for iPhone, no subscription</title>
+<meta name="description" content="Log business drives on your iPhone with no account. Classify trips with a swipe, spot missed drives, and export an IRS-ready PDF or CSV. Pay once.">
+<meta property="og:title" content="MileTally: mileage log for iPhone, no subscription">
+<meta property="og:description" content="Free to log. Pay once to export. Your trips stay on your iPhone.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--ink:#111418;--soft:#5b616b;--line:#dcdde3;--blue:#0071e3;--orange:#b85c00}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1114;--card:#1a1d22;--ink:#f2f3f5;--soft:#a3a9b4;--line:#2c3037;--blue:#4da3ff;--orange:#ffa042}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--blue)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:24px}
+h3{font-size:1.1rem;margin-bottom:6px}
+p{margin:0;max-width:62ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;border:0;padding-top:64px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:28px}
+.brand img{width:48px;height:48px;border-radius:11px}
+.lead{font-size:1.2rem;color:var(--soft);margin:20px 0 28px}
+.cta{display:inline-block;background:#0071e3;color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;text-decoration:none}
+.cta:not([href]){background:var(--line);color:var(--ink)}
+.small{font-size:.92rem;color:var(--soft);margin-top:14px}
+.shot{width:100%;max-width:290px;height:auto;display:block;margin:0 auto;border-radius:34px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 48px}
+.grid p,dd{color:var(--soft)}
+.missed{color:var(--orange)}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.price>div{background:var(--card);border-radius:20px;padding:26px}
+.amount{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:4px 0 14px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}
+dl{margin:0}dt{font-weight:600;margin-top:22px}dt:first-child{margin-top:0}dd{margin:4px 0 0;max-width:66ch}
+footer{padding-top:28px;padding-bottom:48px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+footer nav{margin-bottom:12px;display:flex;gap:20px}
+@media (max-width:720px){.hero,.split,.grid,.price{grid-template-columns:1fr}.hero{padding-top:36px;gap:40px}.split .shot{order:2}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <div class="brand"><img src="img/icon.png" alt="" width="48" height="48">MileTally</div>
+    <h1>A mileage log without the subscription.</h1>
+    <p class="lead">For delivery drivers, real estate agents, and anyone self-employed who deducts business miles. Logging is free. Pay once when you need the export.</p>
+    <!-- 출시 후: href="https://apps.apple.com/app/id6842213979" 추가, 문구를 "Download on the App Store" 로 변경 -->
+    <a class="cta">Coming soon to the App Store</a>
+    <p class="small">iPhone only. No account needed.</p>
+  </div>
+  <img class="shot" src="img/trips.jpg" width="660" height="1434" alt="MileTally trip list showing this month's business miles, the estimated deduction, and a possible missed trip">
+</section>
+
+<section>
+  <h2>What it does</h2>
+  <div class="grid">
+    <div><h3>Logs drives for you</h3><p>With location set to Always, MileTally records the start, end, and distance of each trip. You can also tap Start Trip, or add a drive by hand.</p></div>
+    <div><h3 class="missed">Points out possible missed trips</h3><p>If one trip ends far from where the next begins, you see a reminder. Tap it and the start and end are already filled in.</p></div>
+    <div><h3>Sorts with a swipe</h3><p>Right for Business, left for Personal. Add a place rule and trips ending at your warehouse or office are classified automatically.</p></div>
+    <div><h3>Keeps trips on your iPhone</h3><p>No MileTally servers and no analytics. Addresses are looked up with Apple's geocoding service.</p></div>
+  </div>
+</section>
+
+<section class="split">
+  <img class="shot" src="img/detail.jpg" width="660" height="1434" loading="lazy" alt="MileTally trip detail screen">
+  <div>
+    <h2>Ready for tax time</h2>
+    <p>With MileTally Pro, export a month or a full year as PDF or CSV. Each business trip includes:</p>
+    <ul style="margin:16px 0">
+      <li>Date and purpose</li>
+      <li>Start and end address</li>
+      <li>Distance and deduction</li>
+    </ul>
+    <p>The summary adds up your miles, shows the rate used, and warns you about trips with no purpose.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="price">
+    <div><h3>Free</h3><div class="amount">$0</div><ul><li>Unlimited automatic and manual trips</li><li>Swipe sorting and place rules</li><li>Missed-trip reminders</li><li>Monthly miles and estimated deduction</li></ul></div>
+    <div><h3>MileTally Pro</h3><div class="amount">$29.99 once</div><ul><li>Everything in Free</li><li>PDF and CSV export</li><li>No subscription</li></ul></div>
+  </div>
+  <p class="small">US price. Other countries are shown in local currency in the App Store.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <dl>
+    <dt>Will it catch every drive?</dt>
+    <dd>No app can promise that. GPS and iOS background limits can cause a drive to be missed or start late, so manual recording and missed-trip reminders are built in.</dd>
+    <dt>Does it drain the battery?</dt>
+    <dd>MileTally waits in a low-power mode and uses high-accuracy location only while recording a drive. Continued GPS use can still decrease battery life.</dd>
+    <dt>Does it work outside the US?</dt>
+    <dd>It is made for the US, Canada, the UK, and Australia, with local units, currency, and default rates. You can edit the rate in Settings.</dd>
+    <dt>What if I change phones?</dt>
+    <dd>Trips are included in your normal iPhone backup. Use Restore Purchases to get Pro back with the same Apple Account.</dd>
+  </dl>
+</section>
+</main>
+<footer>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>MileTally does not provide tax advice and is not affiliated with the IRS. Check current rates and confirm your records with a tax professional.</p>
+</footer>
+</body>
+</html>
