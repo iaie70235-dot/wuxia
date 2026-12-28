@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Wristrep - Watch Gym Log for Apple Watch</title>
+<meta name="description" content="Log every set from your Apple Watch while your phone stays in your bag. Three free watch workouts, then a one-time purchase. No subscription, no account.">
+<meta property="og:title" content="Wristrep - Watch Gym Log">
+<meta property="og:description" content="A lift log for your wrist. Try 3 watch workouts free, then pay once.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#f3f5f3;--card:#fff;--ink:#111512;--soft:#586058;--line:#d9ded9;--green:#167a35}
+@media (prefers-color-scheme:dark){:root{--bg:#0e110f;--card:#191d1a;--ink:#f1f4f1;--soft:#a2aba3;--line:#2b312c;--green:#3ddc68}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--green)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:24px}
+h3{font-size:1.1rem;margin-bottom:6px}
+p{margin:0;max-width:62ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;border:0;padding-top:64px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:28px}
+.brand img{border-radius:11px}
+.lead{font-size:1.2rem;color:var(--soft);margin:20px 0 28px}
+.cta{display:inline-block;background:#167a35;color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;text-decoration:none}
+.small{font-size:.92rem;color:var(--soft);margin-top:14px}
+.watch{width:100%;height:auto;display:block;background:#000;border:10px solid #000;border-radius:22%/18%;outline:1px solid var(--line)}
+.hero .watch{max-width:300px;margin:0 auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;list-style:none;margin:0;padding:0}
+.steps li{margin:0}
+.steps .watch{max-width:210px;margin-bottom:20px}
+.steps p,.grid p,dd{color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 48px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.phones img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid var(--line)}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.price>div{background:var(--card);border-radius:20px;padding:26px}
+.amount{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:4px 0 14px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}
+dl{margin:0}dt{font-weight:600;margin-top:22px}dt:first-child{margin-top:0}dd{margin:4px 0 0;max-width:66ch}
+footer{padding-top:28px;padding-bottom:48px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+footer nav{margin-bottom:12px;display:flex;gap:20px}
+@media (max-width:720px){.hero,.split,.grid,.price,.steps{grid-template-columns:1fr}.hero{padding-top:36px;gap:40px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <div class="brand"><img src="img/icon.png" alt="" width="48" height="48">Wristrep - Watch Gym Log</div>
+    <h1>Log your lifts. Leave your phone in the bag.</h1>
+    <p class="lead">Wristrep runs your strength workout on Apple Watch. Pick a routine, set the weight with the Digital Crown, tap Done Set.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6848384433">Download on the App Store</a>
+    <p class="small">Free to download. Requires an Apple Watch paired with your iPhone.</p>
+  </div>
+  <img class="watch" src="img/watch-set.jpg" width="416" height="496" alt="Wristrep on Apple Watch: squat, set 2 of 3, 67.5 kg for 5 reps, with the last result and a Done Set button">
+</section>
+
+<section>
+  <h2>A workout, from your wrist</h2>
+  <ol class="steps">
+    <li><img class="watch" src="img/watch-list.jpg" width="416" height="496" loading="lazy" alt="Watch list with two routines and Quick Workout"><h3>Pick a routine</h3><p>Start one you saved, or a Quick Workout if you have no plan today.</p></li>
+    <li><img class="watch" src="img/watch-rest.jpg" width="416" height="496" loading="lazy" alt="Watch rest timer showing 1:01 and a Skip button"><h3>Log the set, then rest</h3><p>The timer starts when you tap Done Set and taps your wrist when it ends. Choose 60, 90, 120 or 180 seconds.</p></li>
+    <li><img class="watch" src="img/watch-summary.jpg" width="416" height="496" loading="lazy" alt="Watch summary with sets, time, energy, Save and Discard"><h3>Save it</h3><p>See your sets, time and energy. The workout goes to your phone when it is in range.</p></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Built for the middle of a workout</h2>
+  <div class="grid">
+    <div><h3>No waiting for your phone</h3><p>The watch does not need to sync during a workout. Routines are already on it.</p></div>
+    <div><h3>Each set is saved right away</h3><p>If the app closes mid-workout, your completed sets are still there and you can resume.</p></div>
+    <div><h3>Your last result, next to the input</h3><p>See the weight and reps you did last time for the same exercise. Adjust in 2.5 kg or 5 lb steps.</p></div>
+    <div><h3>Apple Health, if you want it</h3><p>With permission, workouts are saved as strength training, and heart rate and active energy show as you lift. Logging works without it.</p></div>
+  </div>
+</section>
+
+<section class="split">
+  <div>
+    <h2>Plan and look back on iPhone</h2>
+    <ul>
+      <li>Build routines with sets, target reps and target weight</li>
+      <li>Choose common lifts from the list or type your own</li>
+      <li>Browse every set of your past workouts</li>
+      <li>Export all your workouts to CSV, free</li>
+    </ul>
+  </div>
+  <div class="phones">
+    <img src="img/routines.jpg" width="660" height="1434" loading="lazy" alt="Routines screen on iPhone">
+    <img src="img/detail.jpg" width="660" height="1434" loading="lazy" alt="Workout detail on iPhone with weight and reps for each set">
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="price">
+    <div><h3>Free</h3><div class="amount">$0</div><ul><li>All phone features</li><li>3 complete watch workouts</li><li>CSV export</li></ul></div>
+    <div><h3>Wristrep Pro</h3><div class="amount">$9.99 once</div><ul><li>Unlimited watch workouts</li><li>One-time purchase</li><li>No subscription</li></ul></div>
+  </div>
+  <p class="small">US price. The App Store shows the price in your local currency.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <dl>
+    <dt>Can I use it without an Apple Watch?</dt>
+    <dd>No. Workouts are logged on the watch. The iPhone app is for routines, history and export.</dd>
+    <dt>Can I edit routines on the watch?</dt>
+    <dd>Not at the moment. Edit them on your iPhone and changes are sent to the watch automatically. For something unplanned, start a Quick Workout.</dd>
+    <dt>Where does my data go?</dt>
+    <dd>It stays on your devices, and in Apple Health if you allow it. There is no account, server, tracking or advertising.</dd>
+  </dl>
+</section>
+</main>
+<footer>
+  <nav><a href="https://apps.apple.com/app/id6848384433">App Store</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Screenshots show sample data. Apple Watch, iPhone and Apple Health are trademarks of Apple Inc.</p>
+</footer>
+</body>
+</html>

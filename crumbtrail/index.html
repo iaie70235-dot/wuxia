@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Crumbtrail: IBS Food Tracker for iPhone</title>
+<meta name="description" content="A private food and symptom diary for iPhone. Free unlimited logging, no account. Pay once for food-by-food counts and PDF or CSV export.">
+<meta property="og:title" content="Crumbtrail: IBS Food Tracker">
+<meta property="og:description" content="Log meals and symptoms in seconds. No account, no subscription.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--ink:#111418;--soft:#5b616b;--line:#dcdde3;--blue:#0071e3}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1114;--card:#1a1d22;--ink:#f2f3f5;--soft:#a3a9b4;--line:#2c3037;--blue:#4da3ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--blue)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:24px}
+h3{font-size:1.1rem;margin-bottom:6px}
+p{margin:0;max-width:62ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;border:0;padding-top:64px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:28px}
+.brand img{width:48px;height:48px;border-radius:11px}
+.lead{font-size:1.2rem;color:var(--soft);margin:20px 0 28px}
+.cta{display:inline-block;background:#0071e3;color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;text-decoration:none}
+.small{font-size:.92rem;color:var(--soft);margin-top:14px}
+.shot{width:100%;max-width:290px;height:auto;display:block;margin:0 auto;border-radius:34px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 48px}
+.grid p,dd{color:var(--soft)}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.price>div{background:var(--card);border-radius:20px;padding:26px}
+.amount{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:4px 0 14px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}
+dl{margin:0}dt{font-weight:600;margin-top:22px}dt:first-child{margin-top:0}dd{margin:4px 0 0;max-width:66ch}
+footer{padding-top:28px;padding-bottom:48px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+footer nav{margin-bottom:12px;display:flex;gap:20px}
+@media (max-width:720px){.hero,.split,.grid,.price{grid-template-columns:1fr}.hero{padding-top:36px;gap:40px}.split .shot{order:2}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <div class="brand"><img src="img/icon.png" alt="" width="48" height="48">Crumbtrail: IBS Food Tracker</div>
+    <h1>Keep track of what you ate and how you felt.</h1>
+    <p class="lead">A private diary for people on an elimination diet or tracking food sensitivities. Logging is free, with no limit on entries.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6848790760">Download on the App Store</a>
+    <p class="small">For iPhone. No account needed.</p>
+  </div>
+  <img class="shot" src="img/log.jpg" width="660" height="1434" alt="Crumbtrail log with sample foods listed by day and a bloating entry rated 3 out of 5">
+</section>
+
+<section>
+  <h2>Quick enough to keep up</h2>
+  <div class="grid">
+    <div><h3>Enter a whole meal at once</h3><p>Type "rice, eggs, coffee" and Crumbtrail saves three entries.</p></div>
+    <div><h3>Reuse recent items</h3><p>Your 12 most recent foods and symptoms are ready to tap.</p></div>
+    <div><h3>Rate each symptom</h3><p>Use your own words and a severity from 1 to 5.</p></div>
+    <div><h3>Log it later</h3><p>Change the time if you forgot. You can edit or delete any entry.</p></div>
+  </div>
+</section>
+
+<section class="split">
+  <img class="shot" src="img/insights.jpg" width="660" height="1434" loading="lazy" alt="Crumbtrail Insights with sample data: pizza was followed by a symptom in 5 of 7 meals, with a baseline of 21 percent">
+  <div>
+    <h2>See what follows each food</h2>
+    <p>Crumbtrail Pro counts how often a symptom came after each food, and shows the full formula on screen.</p>
+    <ul style="margin:16px 0">
+      <li><strong>Early:</strong> up to 2 hours after a food was logged</li>
+      <li><strong>Late:</strong> from 2 to 24 hours after</li>
+      <li><strong>Baseline:</strong> the same rate across all logged meals</li>
+    </ul>
+    <p>Foods with fewer than 5 logs are listed separately, not ranked. This is a count, not a diagnosis.</p>
+    <p class="small">The screenshots show sample data.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Bring it to your appointment</h2>
+  <p>With Pro, export the last 30 days, the last 90 days, or everything. The PDF includes the Early and Late counts and your entries by day. The CSV opens in a spreadsheet.</p>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="price">
+    <div><h3>Free</h3><div class="amount">$0</div><ul><li>Unlimited food and symptom entries</li><li>Edit and delete any entry</li><li>No ads</li></ul></div>
+    <div><h3>Crumbtrail Pro</h3><div class="amount">$14.99 once</div><ul><li>Everything in Free</li><li>Early and Late counts for each food</li><li>PDF and CSV export</li><li>No subscription</li></ul></div>
+  </div>
+  <p class="small">US price. The price in your country is shown before you buy.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <dl>
+    <dt>Can it tell me what I'm allergic to?</dt>
+    <dd>No. Crumbtrail counts your own entries. It does not diagnose any condition or identify allergies. Talk to your clinician before changing your diet.</dd>
+    <dt>Where is my data stored?</dt>
+    <dd>Only on your iPhone. There are no analytics or tracking, and nothing leaves the device unless you export and share a file yourself.</dd>
+    <dt>Does it have a food database or barcode scanner?</dt>
+    <dd>No. You type foods in your own words, so nothing is ever missing from a list.</dd>
+    <dt>Can I move my log to another device?</dt>
+    <dd>Logs do not transfer between devices. You can restore the Pro purchase with the same Apple Account, and export a PDF or CSV to keep a copy of your entries.</dd>
+  </dl>
+  <p style="margin-top:36px"><a class="cta" href="https://apps.apple.com/app/id6848790760">Download on the App Store</a></p>
+</section>
+</main>
+<footer>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Crumbtrail is a personal log, not a medical device.</p>
+</footer>
+</body>
+</html>

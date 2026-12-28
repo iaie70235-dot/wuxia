@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ladlebook: Recipe Saver for iPhone and iPad</title>
+<meta name="description" content="Keep your recipes on your iPhone or iPad. Import an export file or a web recipe, search by ingredient, and make a shopping list. Pay once.">
+<meta property="og:title" content="Ladlebook: Recipe Saver">
+<meta property="og:description" content="Free for 25 recipes. One purchase for unlimited. No account, no ads.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--ink:#111418;--soft:#5b616b;--line:#dcdde3;--accent:#a84a12}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1114;--card:#1a1d22;--ink:#f2f3f5;--soft:#a3a9b4;--line:#2c3037;--accent:#f0935a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--accent)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:24px}
+h3{font-size:1.1rem;margin-bottom:6px}
+p{margin:0;max-width:62ch}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;border:0;padding-top:64px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:28px}
+.brand img{width:48px;height:48px;border-radius:11px}
+.lead{font-size:1.2rem;color:var(--soft);margin:20px 0 28px}
+.cta{display:inline-block;background:#a84a12;color:#fff;font-weight:600;padding:13px 24px;border-radius:999px;text-decoration:none}
+.small{font-size:.92rem;color:var(--soft);margin-top:14px}
+.shot{width:100%;max-width:290px;height:auto;display:block;margin:0 auto;border-radius:34px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 48px}
+.grid p,dd{color:var(--soft)}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.price>div{background:var(--card);border-radius:20px;padding:26px}
+.amount{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:4px 0 14px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}
+dl{margin:0}dt{font-weight:600;margin-top:22px}dt:first-child{margin-top:0}dd{margin:4px 0 0;max-width:66ch}
+footer{padding-top:28px;padding-bottom:48px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+footer nav{margin-bottom:12px;display:flex;gap:20px}
+@media (max-width:720px){.hero,.split,.grid,.price{grid-template-columns:1fr}.hero{padding-top:36px;gap:40px}.split .shot{order:2}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <div class="brand"><img src="img/icon.png" alt="" width="48" height="48">Ladlebook: Recipe Saver</div>
+    <h1>A recipe box you buy once.</h1>
+    <p class="lead">Keep the recipes you cook from in one place on your iPhone or iPad. Free for 25 recipes, unlimited with a single purchase.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6850732068">Download on the App Store</a>
+    <p class="small">For iPhone and iPad. No account, no ads, no subscription.</p>
+  </div>
+  <img class="shot" src="img/recipes.jpg" width="660" height="1434" alt="Ladlebook recipe list with a search bar and category filters">
+</section>
+
+<section>
+  <h2>Getting recipes in</h2>
+  <div class="grid">
+    <div><h3>From an export file</h3><p>Choose a .paprikarecipes file. Ingredients, directions, notes, categories, ratings, and the main photo come across. Importing it twice does not create duplicates.</p></div>
+    <div><h3>From the web</h3><p>Paste a recipe page address and tap Fetch. If the page publishes recipe data, you see a preview before you save.</p></div>
+    <div><h3>By hand</h3><p>Type in a family recipe, add a photo from your library, and edit any field later.</p></div>
+    <div><h3>From your backup</h3><p>Export All saves every recipe, photos included, in one JSON file. Import it again at any time.</p></div>
+  </div>
+</section>
+
+<section class="split">
+  <img class="shot" src="img/detail.jpg" width="660" height="1434" loading="lazy" alt="Garlic Butter Shrimp recipe showing servings, times, ingredients, and an Add to Shopping button">
+  <div>
+    <h2>Find it, then cook it</h2>
+    <p>Search by name, ingredient, or category, or filter by category with one tap. Servings, times, ingredients, and directions are together on one page.</p>
+  </div>
+</section>
+
+<section class="split">
+  <img class="shot" src="img/shopping.jpg" width="660" height="1434" loading="lazy" alt="Shopping list with four items to buy and one checked item at the bottom">
+  <div>
+    <h2>Take the list to the store</h2>
+    <p>Add to Shopping puts each ingredient line on your list. Checked items move to the bottom, and Clear Checked removes only those. You can add your own items too.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="price">
+    <div><h3>Free</h3><div class="amount">$0</div><ul><li>Up to 25 recipes</li><li>Every feature, including import</li><li>Export is never locked</li></ul></div>
+    <div><h3>Ladlebook Unlimited</h3><div class="amount">$4.99 once</div><ul><li>No recipe limit</li><li>Family Sharing</li><li>No subscription</li></ul></div>
+  </div>
+  <p class="small">US price. Other countries are shown in local currency in the App Store.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <dl>
+    <dt>Does it sync between devices?</dt>
+    <dd>Not in this version. Save a backup with Export All, then import that file on your other device.</dd>
+    <dt>Will every recipe website import?</dt>
+    <dd>No. Some pages have no recipe data, block automated downloads, or sit behind a paywall. If no recipe data is found, Ladlebook opens a new recipe with the link filled in. Only https addresses are supported.</dd>
+    <dt>Where are my recipes stored?</dt>
+    <dd>Only on your device. There is no analytics, advertising, or tracking.</dd>
+    <dt>What happens at 25 recipes?</dt>
+    <dd>You keep everything you saved and can still export it. Adding more needs the one-time purchase.</dd>
+  </dl>
+  <p style="margin-top:32px"><a class="cta" href="https://apps.apple.com/app/id6850732068">Download on the App Store</a></p>
+</section>
+</main>
+<footer>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <p>Ladlebook reads your own .paprikarecipes export file. It is not affiliated with or endorsed by the maker of that format.</p>
+</footer>
+</body>
+</html>
